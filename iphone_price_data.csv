@@ -1,0 +1,13 @@
+Model,StorageGB,ReleaseYear,Condition,BatteryHealth,Price
+iPhone 11,64,2019,Used,85,28000
+iPhone 11,128,2019,New,100,42000
+iPhone 12,64,2020,Used,88,35000
+iPhone 12,128,2020,New,100,52000
+iPhone 13,128,2021,New,100,65000
+iPhone 13,256,2021,Used,90,52000
+iPhone 14,128,2022,New,100,78000
+iPhone 14,256,2022,Used,92,65000
+iPhone XR,64,2018,Used,80,22000
+iPhone XR,128,2018,Used,85,26000
+iPhone SE,64,2020,New,100,30000
+iPhone SE,128,2020,Used,90,24000
